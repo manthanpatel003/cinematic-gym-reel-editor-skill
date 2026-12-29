@@ -1,0 +1,106 @@
+{
+ "name": "high-energy",
+ "label": "High-Energy Fitness",
+ "use_for": "Fast songs, plates, PRs. Punchy and colourful.",
+ "intensity": 1,
+ "luma_curve": [
+  [
+   0,
+   0
+  ],
+  [
+   0.12,
+   0.075
+  ],
+  [
+   0.3,
+   0.26
+  ],
+  [
+   0.5,
+   0.52
+  ],
+  [
+   0.72,
+   0.79
+  ],
+  [
+   1,
+   0.98
+  ]
+ ],
+ "curve_sat": 0.95,
+ "saturation": 1.06,
+ "hue_vs_sat": [
+  [
+   0,
+   0.96
+  ],
+  [
+   25,
+   0.96
+  ],
+  [
+   55,
+   1.08
+  ],
+  [
+   110,
+   0.7
+  ],
+  [
+   200,
+   1
+  ],
+  [
+   225,
+   1.0
+  ],
+  [
+   280,
+   0.6
+  ],
+  [
+   340,
+   0.92
+  ]
+ ],
+ "luma_vs_sat": [
+  [
+   0,
+   0.5
+  ],
+  [
+   0.2,
+   1
+  ],
+  [
+   0.7,
+   1.05
+  ],
+  [
+   1,
+   0.7
+  ]
+ ],
+ "shadow_tint": [
+  -0.002,
+  0,
+  0.004
+ ],
+ "skin": {
+  "saturation": 0.94,
+  "luma": 0.03,
+  "curve_keep": 0.2
+ },
+ "rolloff": [
+  0.82,
+  0.98
+ ],
+ "finish": {
+  "grain": 2,
+  "vignette": 0.15,
+  "local_contrast": 0.2,
+  "sharpen": 0.2
+ }
+}

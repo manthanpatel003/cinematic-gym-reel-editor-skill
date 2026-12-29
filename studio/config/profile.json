@@ -1,0 +1,51 @@
+{
+  "grade": {
+    "look": "gym-moody",
+    "intensity": 0.92,
+    "auto": false,
+    "match_strength": 0,
+    "protect_skin": false,
+    "denoise": "auto",
+    "locked": true
+  },
+  "finish": {
+    "grain": 4,
+    "vignette": 0.3,
+    "sharpen": 0.15,
+    "legal": "strict"
+  },
+  "style": "auto",
+  "transitions": [
+    "cut",
+    "whip",
+    "dip-white"
+  ],
+  "sfx": {
+    "favorites": [
+      "plate-clank",
+      "thud",
+      "sub-drop",
+      "whoosh-short",
+      "riser"
+    ],
+    "gain": 0.5,
+    "max_per_10s": 6
+  },
+  "audio": {
+    "lufs": -14,
+    "true_peak": -1,
+    "gym_ambience": 0.25,
+    "no_music_bpm": 130
+  },
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "source",
+    "duration": 25
+  },
+  "privacy": {
+    "claude_may_view_frames": null
+  },
+  "learned": [],
+  "feedback": []
+}

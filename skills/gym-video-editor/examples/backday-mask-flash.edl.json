@@ -1,0 +1,422 @@
+{
+  "project": "backday-dec23",
+  "style": "dark-cinematic",
+  "fps": 30,
+  "target_duration": 25,
+  "music": {
+    "bpm": 94,
+    "instagram": "Back In Black - AC/DC"
+  },
+  "drop": 5.1,
+  "size": [
+    1080,
+    1920
+  ],
+  "grade": {
+    "look": "gym-moody",
+    "intensity": 0.92,
+    "auto": false,
+    "match_strength": 0,
+    "protect_skin": false,
+    "denoise": "auto"
+  },
+  "finish": {
+    "grain": 4,
+    "vignette": 0.3,
+    "sharpen": 0.15,
+    "legal": "strict"
+  },
+  "ambience": 0.45,
+  "shots": [
+    {
+      "id": "s01",
+      "clip": "c07",
+      "role": "hook",
+      "beats": 2,
+      "hit": 28.94,
+      "in": 28.3,
+      "cx": 0.56,
+      "cy": 0.42,
+      "tight": 0.85,
+      "grade": {
+        "exposure": -0.3
+      },
+      "audio": "keep",
+      "volume": 0.15,
+      "why": "back double biceps",
+      "enter": null,
+      "pulse": [
+        28.94
+      ],
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "out": 29.5667,
+      "start": 0.0,
+      "end": 1.267
+    },
+    {
+      "id": "s02",
+      "clip": "c15",
+      "role": "story",
+      "beats": 2,
+      "hit": 24.2,
+      "in": 23.6,
+      "cx": 0.57,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.25
+      },
+      "audio": "keep",
+      "volume": 0.5,
+      "why": "walks in from the light",
+      "enter": "pop",
+      "out": 24.9,
+      "start": 1.267,
+      "end": 2.567
+    },
+    {
+      "id": "s03",
+      "clip": "c14",
+      "role": "story",
+      "beats": 2,
+      "hit": 35.3,
+      "in": 34.7,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.2
+      },
+      "audio": "keep",
+      "volume": 0.4,
+      "why": "hoodie walk to camera",
+      "enter": "pop",
+      "out": 35.9667,
+      "start": 2.567,
+      "end": 3.833
+    },
+    {
+      "id": "s04",
+      "clip": "c14",
+      "role": "story",
+      "beats": 2,
+      "hit": 84.8,
+      "in": 84.16,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.2
+      },
+      "audio": "keep",
+      "volume": 0.4,
+      "why": "the jump, into the drop",
+      "enter": "pop",
+      "out": 85.4267,
+      "start": 3.833,
+      "end": 5.1
+    },
+    {
+      "id": "s05",
+      "clip": "c05",
+      "role": "drop",
+      "beats": 2,
+      "hit": 12.62,
+      "in": 12.0,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.55,
+        "saturation": 0.8
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "dumbbell row, close",
+      "enter": "bloom",
+      "punch": [
+        {
+          "at": 12.62,
+          "amount": 0.05
+        }
+      ],
+      "out": 13.2667,
+      "start": 5.1,
+      "end": 6.367
+    },
+    {
+      "id": "s06",
+      "clip": "c01",
+      "role": "build",
+      "beats": 2,
+      "hit": 57.04,
+      "in": 56.4,
+      "cx": 0.62,
+      "cy": 0.56,
+      "tight": 0.62,
+      "grade": {
+        "exposure": 0.15
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "pulldown, bar to chest",
+      "enter": "pop",
+      "out": 57.7,
+      "start": 6.367,
+      "end": 7.667
+    },
+    {
+      "id": "s07",
+      "clip": "c06",
+      "role": "build",
+      "beats": 4,
+      "hit": 56.14,
+      "in": 55.5,
+      "cx": 0.42,
+      "cy": 0.52,
+      "tight": 0.8,
+      "grade": {
+        "exposure": 0.1
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "two full rows",
+      "enter": "pop",
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "out": 58.0333,
+      "start": 7.667,
+      "end": 10.2
+    },
+    {
+      "id": "s08",
+      "clip": "c03",
+      "role": "build",
+      "beats": 4,
+      "hit": 88.64,
+      "in": 88.0,
+      "cx": 0.52,
+      "cy": 0.56,
+      "tight": 0.55,
+      "grade": {
+        "exposure": 0.1
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "T-bar rows",
+      "enter": "bloom",
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "out": 90.5667,
+      "start": 10.2,
+      "end": 12.767
+    },
+    {
+      "id": "s09",
+      "clip": "c05",
+      "role": "build",
+      "beats": 2,
+      "hit": 16.14,
+      "in": 15.5,
+      "cx": 0.5,
+      "cy": 0.4,
+      "tight": 0.9,
+      "grade": {
+        "exposure": 0.55,
+        "saturation": 0.8
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "row, close",
+      "enter": "pop",
+      "out": 16.7667,
+      "start": 12.767,
+      "end": 14.033
+    },
+    {
+      "id": "s10",
+      "clip": "c01",
+      "role": "build",
+      "beats": 2,
+      "hit": 60.19,
+      "in": 59.55,
+      "cx": 0.62,
+      "cy": 0.56,
+      "tight": 0.62,
+      "grade": {
+        "exposure": 0.15
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "heavy pulldown with spotter",
+      "enter": "pop",
+      "out": 60.85,
+      "start": 14.033,
+      "end": 15.333
+    },
+    {
+      "id": "s11",
+      "clip": "c06",
+      "role": "climax",
+      "beats": 2,
+      "hit": 69.29,
+      "in": 68.65,
+      "cx": 0.42,
+      "cy": 0.5,
+      "tight": 0.8,
+      "grade": {
+        "exposure": 0.1
+      },
+      "audio": "keep",
+      "volume": 0.45,
+      "why": "last row to full height",
+      "enter": "pop",
+      "out": 69.9167,
+      "start": 15.333,
+      "end": 16.6
+    },
+    {
+      "id": "s12",
+      "clip": "c06",
+      "role": "story",
+      "beats": 2,
+      "hit": 82.7,
+      "in": 82.1,
+      "cx": 0.5,
+      "cy": 0.55,
+      "tight": 0.6,
+      "grade": {
+        "exposure": 0.15
+      },
+      "audio": "keep",
+      "volume": 0.3,
+      "why": "spent, looks at the camera",
+      "enter": "pop",
+      "out": 83.3667,
+      "start": 16.6,
+      "end": 17.867
+    },
+    {
+      "id": "s13",
+      "clip": "c07",
+      "role": "climax",
+      "beats": 2,
+      "hit": 12.0,
+      "in": 11.4,
+      "cx": 0.5,
+      "cy": 0.42,
+      "tight": 0.85,
+      "grade": {
+        "exposure": -0.3
+      },
+      "audio": "keep",
+      "volume": 0.15,
+      "why": "front double biceps",
+      "enter": "bloom",
+      "out": 12.6667,
+      "start": 17.867,
+      "end": 19.133
+    },
+    {
+      "id": "s14",
+      "clip": "c07",
+      "role": "climax",
+      "beats": 2,
+      "hit": 18.4,
+      "in": 17.8,
+      "cx": 0.5,
+      "cy": 0.42,
+      "tight": 0.85,
+      "grade": {
+        "exposure": -0.3
+      },
+      "audio": "keep",
+      "volume": 0.15,
+      "why": "back double biceps",
+      "enter": "pop",
+      "out": 19.1,
+      "start": 19.133,
+      "end": 20.433
+    },
+    {
+      "id": "s15",
+      "clip": "c07",
+      "role": "climax",
+      "beats": 2,
+      "hit": 40.7,
+      "in": 40.1,
+      "cx": 0.5,
+      "cy": 0.42,
+      "tight": 0.85,
+      "grade": {
+        "exposure": -0.3
+      },
+      "audio": "keep",
+      "volume": 0.15,
+      "why": "lat spread",
+      "enter": "pop",
+      "out": 41.3667,
+      "start": 20.433,
+      "end": 21.7
+    },
+    {
+      "id": "s16",
+      "clip": "c07",
+      "role": "climax",
+      "beats": 2,
+      "hit": 42.2,
+      "in": 41.6,
+      "cx": 0.5,
+      "cy": 0.42,
+      "tight": 0.85,
+      "grade": {
+        "exposure": -0.3
+      },
+      "audio": "keep",
+      "volume": 0.15,
+      "why": "looks back over the shoulder",
+      "enter": "pop",
+      "out": 42.8667,
+      "start": 21.7,
+      "end": 22.967
+    },
+    {
+      "id": "s17",
+      "clip": "c15",
+      "role": "ending",
+      "beats": 4,
+      "hit": 6,
+      "in": 4.2,
+      "cx": 0.57,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.25
+      },
+      "audio": "keep",
+      "volume": 0.5,
+      "why": "walks out into the light",
+      "enter": "bloom",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "out": 6.7667,
+      "start": 22.967,
+      "end": 25.533
+    }
+  ],
+  "sfx": [],
+  "audio": {
+    "lufs": -20,
+    "tp": -3
+  },
+  "duration": 25.533
+}

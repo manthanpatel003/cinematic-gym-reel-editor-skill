@@ -1,0 +1,444 @@
+{
+  "project": "gym-dec28",
+  "style": "dark-cinematic",
+  "fps": 30,
+  "target_duration": 24,
+  "music": {
+    "bpm": 162,
+    "instagram": "Somewhere I Belong - Linkin Park"
+  },
+  "drop": 5.933,
+  "grade": {
+    "look": "gym-moody",
+    "intensity": 0.92,
+    "auto": false,
+    "match_strength": 0,
+    "protect_skin": false,
+    "denoise": "auto"
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "finish": {
+    "grain": 4,
+    "vignette": 0.3,
+    "sharpen": 0.15,
+    "legal": "strict"
+  },
+  "ambience": 0.2,
+  "shots": [
+    {
+      "id": "s01",
+      "clip": "c21",
+      "role": "hook",
+      "beats": 4,
+      "hit": 85.1,
+      "in": 84.0,
+      "cx": 0.46,
+      "cy": 0.55,
+      "tight": 0.72,
+      "grade": {
+        "exposure": 0
+      },
+      "audio": "keep",
+      "volume": 0.2,
+      "why": "heavy rep sinking into the hole",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "out": 85.4667,
+      "start": 0.0,
+      "end": 1.467
+    },
+    {
+      "id": "s02",
+      "clip": "c13",
+      "role": "story",
+      "beats": 2,
+      "hit": 1.2,
+      "in": 0.8,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 1.0
+      },
+      "audio": "keep",
+      "volume": 0.5,
+      "why": "ride in, headlight on the wall",
+      "out": 1.5667,
+      "start": 1.467,
+      "end": 2.233
+    },
+    {
+      "id": "s03",
+      "clip": "c12",
+      "role": "story",
+      "beats": 4,
+      "hit": 10,
+      "in": 9.0,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.3
+      },
+      "audio": "keep",
+      "volume": 0.3,
+      "why": "lift ride, silhouette in the mirror",
+      "out": 10.4667,
+      "start": 2.233,
+      "end": 3.7
+    },
+    {
+      "id": "s04",
+      "clip": "c15",
+      "role": "story",
+      "beats": 4,
+      "hit": 24.5,
+      "in": 23.6,
+      "cx": 0.55,
+      "cy": 0.55,
+      "tight": 0.85,
+      "grade": {
+        "exposure": 0.25
+      },
+      "audio": "keep",
+      "volume": 0.5,
+      "why": "walks in from the light",
+      "out": 25.1,
+      "start": 3.7,
+      "end": 5.2
+    },
+    {
+      "id": "s05",
+      "clip": "c14",
+      "role": "story",
+      "beats": 2,
+      "hit": 75.8,
+      "in": 75.3,
+      "cx": 0.52,
+      "cy": 0.5,
+      "tight": 0.8,
+      "grade": {
+        "exposure": 0.1
+      },
+      "audio": "keep",
+      "volume": 0.4,
+      "why": "headphones on",
+      "out": 76.0333,
+      "start": 5.2,
+      "end": 5.933
+    },
+    {
+      "id": "s06",
+      "clip": "c19",
+      "role": "drop",
+      "beats": 4,
+      "hit": 9.05,
+      "in": 8.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0
+      },
+      "audio": "keep",
+      "volume": 0.3,
+      "why": "first plate slides on, face and plate in frame",
+      "flash": true,
+      "out": 9.9667,
+      "start": 5.933,
+      "end": 7.4
+    },
+    {
+      "id": "s07",
+      "clip": "c20",
+      "role": "build",
+      "beats": 4,
+      "hit": 38.5,
+      "in": 37.75,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.2
+      },
+      "audio": "keep",
+      "volume": 0.2,
+      "why": "set 1, wide, full rep",
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "out": 39.25,
+      "start": 7.4,
+      "end": 8.9
+    },
+    {
+      "id": "s08",
+      "clip": "c20",
+      "role": "build",
+      "beats": 2,
+      "hit": 62,
+      "in": 61.5,
+      "cx": 0.42,
+      "cy": 0.45,
+      "tight": 0.7,
+      "grade": {
+        "exposure": 0
+      },
+      "audio": "keep",
+      "volume": 0.15,
+      "why": "face shot between sets",
+      "out": 62.2333,
+      "start": 8.9,
+      "end": 9.633
+    },
+    {
+      "id": "s09",
+      "clip": "c21",
+      "role": "build",
+      "beats": 4,
+      "hit": 68.0,
+      "in": 67.25,
+      "cx": 0.48,
+      "cy": 0.55,
+      "tight": 0.85,
+      "grade": {
+        "exposure": 0.2
+      },
+      "audio": "keep",
+      "volume": 0.2,
+      "why": "set 2, green plates, full rep",
+      "zoom": [
+        1.05,
+        1.0
+      ],
+      "out": 68.7167,
+      "start": 9.633,
+      "end": 11.1
+    },
+    {
+      "id": "s10",
+      "clip": "c22",
+      "role": "story",
+      "beats": 2,
+      "hit": 57,
+      "in": 56.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.1
+      },
+      "audio": "keep",
+      "volume": 0.14,
+      "why": "belt pulled tight",
+      "out": 57.2667,
+      "start": 11.1,
+      "end": 11.867
+    },
+    {
+      "id": "s11",
+      "clip": "c23",
+      "role": "story",
+      "beats": 2,
+      "hit": 47.4,
+      "in": 47.0,
+      "cx": 0.5,
+      "cy": 0.45,
+      "tight": 0.55,
+      "grade": {
+        "exposure": 0
+      },
+      "audio": "keep",
+      "volume": 0.14,
+      "why": "focus before the top set",
+      "out": 47.7333,
+      "start": 11.867,
+      "end": 12.6
+    },
+    {
+      "id": "s12",
+      "clip": "c23",
+      "role": "build",
+      "beats": 4,
+      "hit": 83.0,
+      "in": 82.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.25
+      },
+      "audio": "keep",
+      "volume": 0.2,
+      "why": "top set, wide, spotter in",
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "out": 83.5667,
+      "start": 12.6,
+      "end": 14.067
+    },
+    {
+      "id": "s13",
+      "clip": "c20",
+      "role": "build",
+      "beats": 2,
+      "hit": 52.1,
+      "in": 51.75,
+      "cx": 0.48,
+      "cy": 0.6,
+      "tight": 0.62,
+      "grade": {
+        "exposure": 0
+      },
+      "audio": "keep",
+      "volume": 0.2,
+      "why": "quick rep, close",
+      "out": 52.4833,
+      "start": 14.067,
+      "end": 14.8
+    },
+    {
+      "id": "s14",
+      "clip": "c23",
+      "role": "climax",
+      "beats": 8,
+      "hit": 95.6,
+      "in": 95.05,
+      "cx": 0.5,
+      "cy": 0.55,
+      "tight": 0.66,
+      "grade": {
+        "exposure": 0.1
+      },
+      "audio": "keep",
+      "volume": 0.25,
+      "why": "last rep, full grind to lockout in real time",
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "out": 98.0167,
+      "start": 14.8,
+      "end": 17.767
+    },
+    {
+      "id": "s15",
+      "clip": "c24",
+      "role": "build",
+      "beats": 4,
+      "hit": 90,
+      "in": 89.0,
+      "cx": 0.45,
+      "cy": 0.55,
+      "tight": 0.85,
+      "grade": {
+        "exposure": 0.3
+      },
+      "audio": "keep",
+      "volume": 0.12,
+      "why": "leg extension",
+      "out": 90.5,
+      "start": 17.767,
+      "end": 19.267
+    },
+    {
+      "id": "s16",
+      "clip": "c26",
+      "role": "story",
+      "beats": 4,
+      "hit": 1.3,
+      "in": 0.6,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": -0.3
+      },
+      "audio": "keep",
+      "volume": 0.2,
+      "why": "wipes the sweat off",
+      "out": 2.0667,
+      "start": 19.267,
+      "end": 20.733
+    },
+    {
+      "id": "s17",
+      "clip": "c15",
+      "role": "ending",
+      "beats": 8,
+      "hit": 6,
+      "in": 4.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "tight": 1,
+      "grade": {
+        "exposure": 0.25
+      },
+      "audio": "keep",
+      "volume": 0.5,
+      "why": "walks out into the light",
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "out": 7.1667,
+      "start": 20.733,
+      "end": 23.7
+    }
+  ],
+  "sfx": [
+    {
+      "at_hit": "s01",
+      "kind": "thud",
+      "gain": 0.45
+    },
+    {
+      "at_shot_start": "s06",
+      "kind": "riser",
+      "gain": 0.3
+    },
+    {
+      "at_hit": "s06",
+      "kind": "plate-clank",
+      "gain": 0.3
+    },
+    {
+      "at_shot_start": "s06",
+      "kind": "sub-drop",
+      "gain": 0.25
+    },
+    {
+      "at_hit": "s09",
+      "kind": "thud",
+      "gain": 0.4
+    },
+    {
+      "at_shot_start": "s14",
+      "kind": "riser",
+      "gain": 0.25
+    },
+    {
+      "at_hit": "s14",
+      "kind": "sub-drop",
+      "gain": 0.3
+    },
+    {
+      "at_shot_start": "s17",
+      "kind": "thud",
+      "gain": 0.35
+    }
+  ],
+  "audio": {
+    "lufs": -18,
+    "tp": -3
+  },
+  "duration": 23.7
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+D="$(cd "$(dirname "$0")" && pwd)"
+export PYTHONHASHSEED=0 GLOG_minloglevel=3 TF_CPP_MIN_LOG_LEVEL=3
+exec "$D/.venv/bin/python" "$D/scripts/studio.py" "$@"

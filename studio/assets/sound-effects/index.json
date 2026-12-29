@@ -1,0 +1,30 @@
+{
+ "note": "Off by default: this user wants real gym sound. Use only when they ask.",
+ "licence": "generated on this Mac by code, free to use",
+ "impact": [
+  "impact",
+  "hit-hard",
+  "boom",
+  "thud"
+ ],
+ "bass": [
+  "bass-drop",
+  "sub-drop"
+ ],
+ "build-up": [
+  "riser",
+  "riser-long",
+  "reverse-cymbal"
+ ],
+ "movement": [
+  "whoosh",
+  "whoosh-short"
+ ],
+ "gym-like (artificial)": [
+  "barbell-drop",
+  "plate-clank"
+ ],
+ "tension": [
+  "heartbeat"
+ ]
+}

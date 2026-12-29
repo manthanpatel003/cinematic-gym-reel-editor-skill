@@ -1,0 +1,7 @@
+{
+  "dark-cinematic": {"beats_per_shot": [4, 4, 2], "intensity": 0.95, "exposure": -0.15, "ramps": 1, "zoom": 0.05, "transition": "cut", "sfx": ["riser", "sub-drop", "thud"], "ambience": 0.2, "flash": false},
+  "premium-fitness": {"beats_per_shot": [4, 2, 2], "intensity": 0.65, "exposure": 0.0, "ramps": 1, "zoom": 0.04, "transition": "cut", "sfx": ["whoosh-short", "thud"], "ambience": 0.2, "flash": false},
+  "aggressive-gym": {"beats_per_shot": [2, 2, 1, 1], "intensity": 0.85, "exposure": 0.0, "ramps": 2, "zoom": 0.08, "transition": "whip", "sfx": ["riser", "bass-drop", "plate-clank", "whoosh-short", "thud"], "ambience": 0.25, "flash": true},
+  "slow-motion": {"beats_per_shot": [4, 8], "intensity": 0.85, "exposure": -0.05, "ramps": 3, "zoom": 0.05, "transition": "cut", "sfx": ["sub-drop", "thud"], "ambience": 0.15, "flash": false},
+  "documentary": {"beats_per_shot": [8, 4], "intensity": 0.5, "exposure": 0.0, "ramps": 0, "zoom": 0.0, "transition": "cut", "sfx": [], "ambience": 0.8, "flash": false}
+}

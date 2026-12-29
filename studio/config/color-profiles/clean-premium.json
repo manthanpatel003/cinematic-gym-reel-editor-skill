@@ -1,0 +1,105 @@
+{
+ "name": "clean-premium",
+ "label": "Clean Premium Fitness",
+ "use_for": "Equipment, form demos, brand-style shots. Bright, neutral, crisp.",
+ "intensity": 1,
+ "luma_curve": [
+  [
+   0,
+   0.004
+  ],
+  [
+   0.12,
+   0.11
+  ],
+  [
+   0.3,
+   0.32
+  ],
+  [
+   0.5,
+   0.55
+  ],
+  [
+   0.75,
+   0.81
+  ],
+  [
+   1,
+   0.98
+  ]
+ ],
+ "curve_sat": 0.6,
+ "saturation": 0.92,
+ "hue_vs_sat": [
+  [
+   0,
+   1
+  ],
+  [
+   25,
+   0.95
+  ],
+  [
+   55,
+   0.8
+  ],
+  [
+   110,
+   0.65
+  ],
+  [
+   185,
+   0.85
+  ],
+  [
+   220,
+   0.9
+  ],
+  [
+   280,
+   0.55
+  ],
+  [
+   340,
+   0.95
+  ]
+ ],
+ "luma_vs_sat": [
+  [
+   0,
+   0.6
+  ],
+  [
+   0.2,
+   1
+  ],
+  [
+   0.8,
+   0.95
+  ],
+  [
+   1,
+   0.5
+  ]
+ ],
+ "shadow_tint": [
+  0,
+  0,
+  0.004
+ ],
+ "skin": {
+  "saturation": 0.88,
+  "luma": 0.02
+ },
+ "rolloff": [
+  0.82,
+  0.98
+ ],
+ "finish": {
+  "grain": 1,
+  "vignette": 0.08,
+  "local_contrast": 0.22,
+  "sharpen": 0.25
+ }
+}
