@@ -17,3 +17,10 @@ Per shot: `"text": [{"word","layer","y","h","w","x","at","until"}]`
 
 The cutout follows the main subject, equipment included (`bin/subjectmask`). If a rack or beam cuts the letters, put `"cutout": "person"` on the shot. Code: `scripts/depthtext.py`. Example: `examples/chestday-depth-text.edl.json`.
 View the text shots at full size before delivery: clean hair edges, no missing letters.
+
+## Soft songs: use the soft style
+The white flash suits fast sound, not a soft song. Words should match the picture and the mood of the song.
+- Top level `"text_style": "soft"`, `"melt": 12`; `"enter": "dissolve"` on story shots, plain cuts between lifts. No `pop`, `bloom` or `pulse`. Code: `scripts/softtext.py`, example `examples/chestday-soft-text.edl.json`.
+- It keeps natural letter shapes, darkens a bright wall behind the words, and fades slowly. `h` is a maximum; `maxw` limits width.
+- Before writing words, find out what the voice in the song says and when (captioned reels on the song's page, trailer reports, spectrogram for the pauses). Write original words that answer it at that moment. Never paste lyrics or film lines.
+- Text hidden by dumbbells or a walking body goes to `front`, low in the frame.

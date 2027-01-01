@@ -13,7 +13,7 @@ def engine():
     hits = [h for p in pats for h in glob.glob(p) if os.path.isdir(os.path.join(h, "scripts"))]
     if not hits:
         sys.exit("video-studio-core not found: install the video-studio plugin first")
-    ver = lambda p: [int(x) for x in re.findall(r"\d+", p.split("video-studio/")[-1])[:3]]
+    ver = lambda p: [int(x) for x in re.findall(r"\d+", p.replace("\\", "/").split("video-studio/")[-1])[:3]]
     return os.path.join(max(hits, key=ver), "scripts")
 
 
@@ -45,6 +45,11 @@ def save(p, data):
 
 def report(project, name):
     return path("reports", project, mk=True) + "/" + name
+
+
+def h264(bitrate):
+    """Video chip on a Mac, software everywhere else."""
+    return ["-c:v", "h264_videotoolbox", "-b:v", bitrate] if sys.platform == "darwin" else ["-c:v", "libx264", "-preset", "veryfast", "-b:v", bitrate]
 
 
 def ff(args, **kw):

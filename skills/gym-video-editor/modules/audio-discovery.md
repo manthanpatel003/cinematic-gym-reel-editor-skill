@@ -8,7 +8,7 @@
 7. Never download or rip songs. Add them with the Edits app, below.
 
 ## What they accept
-- International, no Hindi or film songs, no single-country language: it narrows who the reel is shown to. Instrumental or English is safest.
+- Choose for reach in the country the user wants viewers from. Any language that fits there. Nothing cringe.
 - Trend started in the last 1-2 days, 7 at most. Evidence: dates of the top reels on the audio page. Post date from a shortcode: base64 id, `(id >> 23) + 1314220021721` ms. Say plainly when the evidence is weaker than that.
 - An arrow next to a song in Edits means Instagram marks it as rising. Check its release date: old songs get it too.
 

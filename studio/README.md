@@ -4,7 +4,7 @@ In Claude Code: `/gym-video-editor` and say where the clips are.
 
 By hand:
 
-    ./gvs doctor
+    ./gvs doctor        (Windows PowerShell: .\gvs.cmd doctor)
     ./gvs ingest legday ~/Desktop/gym
     ./gvs analyze legday
     ./gvs draft legday --style aggressive-gym --duration 25 --music assets/music/track.wav

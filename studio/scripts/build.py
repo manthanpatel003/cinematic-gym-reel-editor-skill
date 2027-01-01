@@ -163,12 +163,20 @@ def build(project, fast=False):
     if abs(n - want) > 1:
         sys.exit(f"assembly is broken: {n} frames, expected {want}")
     cut = f"{work}/assembled.mp4"
-    if any(x.get("text") for x in shots):
+    soft = edl.get("text_style") == "soft"
+    if soft:
+        import softtext
+        cut = softtext.dissolve(edl, spec, cut, work, W, H)
+        cut = softtext.run(edl, cut, work, W, H)
+    elif any(x.get("text") for x in shots):
         import depthtext
         cut = depthtext.run(edl, cut, work, W, H)
-    if any(x.get("enter") or x.get("pulse") for x in shots):
+    import moves
+    if not soft and any(x.get("enter") in ("pop", "bloom") or x.get("pulse") for x in shots):
         import maskflash
         cut = maskflash.run(edl, bases, cut, work, W, H)
+    if any(x.get("enter") in moves.KINDS or x.get("echo") for x in shots):
+        cut = moves.run(edl, cut, work, W, H)
     mus = edl.get("music") or {}
     plan = {"output": {"width": W, "height": H, "fps": fps}, "finish": {**edl["finish"], **{k: v for k, v in look_finish(edl).items() if k in ("grain", "vignette", "sharpen")}}, "audio": {"platform": "reels", "voice": False, **edl.get("audio", {})}, "roomTone": False,
             "sfx": [{"t": x["t"], "file": x["file"], "gain": x["gain"]} for x in sfx]}

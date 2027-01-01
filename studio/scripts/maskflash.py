@@ -1,15 +1,7 @@
 """Mask flash: the next shot's subject pops up as a white silhouette, or swells into a full glow, before the cut."""
 import os, glob, subprocess, shutil
 import numpy as np, cv2
-
-BIN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bin", "personmask")
-
-
-def tool():
-    if not os.path.exists(BIN):
-        os.makedirs(os.path.dirname(BIN), exist_ok=True)
-        subprocess.run(["swiftc", "-O", os.path.join(os.path.dirname(os.path.abspath(__file__)), "personmask.swift"), "-o", BIN], check=True)
-    return BIN
+import cutout
 
 
 def masks(jobs, work, W, H):
@@ -17,7 +9,7 @@ def masks(jobs, work, W, H):
     d = f"{work}/masks"; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     ps = [subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(t, 0):.4f}", "-i", b, "-frames:v", "1", f"{d}/{k}.png"]) for k, (b, t) in jobs.items()]
     [p.wait() for p in ps]
-    subprocess.run([tool(), d, *[f"{d}/{k}.png" for k in jobs]], check=True, capture_output=True)
+    cutout.people(d, [f"{d}/{k}.png" for k in jobs])
     out = {}
     for k in jobs:
         m = [cv2.resize(cv2.imread(f, 0), (W, H)).astype(np.float32) / 255 for f in sorted(glob.glob(f"{d}/{k}_*.png"))]
@@ -69,7 +61,7 @@ def run(edl, bases, src, work, W, H):
     fps, jobs, plan = edl["fps"], {}, {}
     for s, b in zip(edl["shots"], bases):
         c = round(s["start"] * fps)
-        if s.get("enter") and c:
+        if s.get("enter") in ("pop", "bloom") and c:
             jobs[s["id"]] = (b, s["in"] - s["_a"])
             for st in (range(-3, 0) if s["enter"] == "pop" else range(-4, 7)):
                 plan.setdefault(c + st, []).append((s["id"], s["enter"], st))

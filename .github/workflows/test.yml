@@ -1,0 +1,47 @@
+name: test
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: "1"
+      VIDEO_STUDIO_CORE: ${{ github.workspace }}/engine/plugins/video-studio/skills/video-studio-core
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Viprasol-Tech/claude-video-editing-skills
+          ref: v2.2.0
+          path: engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg libegl1 libgles2
+      - if: runner.os == 'Windows'
+        run: choco install ffmpeg -y --no-progress
+      - if: runner.os == 'macOS'
+        run: brew install ffmpeg
+      - name: Install
+        run: python install.py
+      - name: Effects (Windows)
+        if: runner.os == 'Windows'
+        run: '& "$HOME\Movies\GymVideoStudio\.venv\Scripts\python.exe" tests\effects.py'
+      - name: Effects
+        if: runner.os != 'Windows'
+        run: ~/Movies/GymVideoStudio/.venv/bin/python tests/effects.py
+      - name: Self-test (Windows)
+        if: runner.os == 'Windows'
+        run: '& "$HOME\Movies\GymVideoStudio\gvs.cmd" selftest'
+      - name: Self-test
+        if: runner.os != 'Windows'
+        run: ~/Movies/GymVideoStudio/gvs selftest

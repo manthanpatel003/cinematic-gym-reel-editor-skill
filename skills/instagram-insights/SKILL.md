@@ -31,4 +31,14 @@ Watch time was not on the web pages read. Ask for a screenshot of the reel's ret
 ## Scheduled posts
 `https://www.instagram.com/scheduled_content/` lists them. Caption, location, collaborators, date and time can be edited there; the edit window shows no way to swap the video. "Share" and "Save" act for real: get a yes to the exact text first.
 
+- Save needs a real mouse click; a scripted click can close the window without saving. Reload and read it back.
+- A later date can move at most 7 days per save, and never more than 29 days from now. Earlier dates have no such limit. (Seen 1 Jan 2027.)
+- Set the crop to 9:16 each time; it starts square.
+
+## Trial reels
+The website has no Trial switch. In the phone app, if the account has it: New reel > share screen > Audience > **Trial**.
+- It can't be added to a reel already scheduled. Post it as a new reel, then remove the scheduled copy after the user's yes, or it goes out twice.
+- Check the Threads switch first: a trial shared there is a normal reel on Threads.
+- Trials go to non-followers first and usually get fewer views. Compare trials only with trials, at 24 h and 72 h.
+
 To edit a reel, use the `gym-video-editor` skill.

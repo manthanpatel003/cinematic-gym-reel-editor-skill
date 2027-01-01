@@ -2,7 +2,7 @@
 import glob, shutil, subprocess
 import cv2, numpy as np
 from common import *
-import maskflash
+import cutout
 
 
 def track(video, d, every=2, width=540):
@@ -11,7 +11,7 @@ def track(video, d, every=2, width=540):
     ff(["-i", video, "-vf", f"select='not(mod(n,{every}))',scale={width}:-2", "-fps_mode", "passthrough", f"{d}/f%04d.png"])
     fs = sorted(glob.glob(f"{d}/f????.png"))
     for i in range(0, len(fs), 60):
-        subprocess.run([maskflash.tool(), d, *fs[i:i + 60]], check=True, capture_output=True)
+        cutout.people(d, fs[i:i + 60])
     out, last = [], None
     for f in fs:
         m = [cv2.imread(x, 0).astype(np.float32) / 255 for x in sorted(glob.glob(f[:-4] + "_*.png"))]

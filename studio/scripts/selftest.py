@@ -30,7 +30,7 @@ def footage(out, period, cast=(1, 1, 1), gain=1.0, noise=2, shake=0, land=False,
         k = int(t * sr); c = plate_clank(rng) * 0.18; n = min(len(c), len(y) - k); y[k:k + n] += c[:n]
     write_wav(wav, np.stack([y, y], 1), sr)
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}", "-r", str(fps), "-i", "-", "-i", wav, "-vf", "scale=out_color_matrix=bt709:out_range=tv,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv",
-                          "-c:v", "h264_videotoolbox", "-b:v", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", out], stdin=subprocess.PIPE)
+                          *h264("16M"), "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", out], stdin=subprocess.PIPE)
     skin, cx = (112, 142, 196), w // 2 + ox
     for i in range(int(secs * fps)):
         t = i / fps

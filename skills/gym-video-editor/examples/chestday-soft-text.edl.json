@@ -1,0 +1,1050 @@
+{
+ "project": "gym-dec29",
+ "style": "dark-cinematic",
+ "fps": 30,
+ "target_duration": 50,
+ "music": {
+  "bpm": 94,
+  "beats": [
+   0.0,
+   2.56,
+   3.52,
+   5.14,
+   6.82,
+   8.0,
+   10.16,
+   11.4,
+   12.44,
+   13.3,
+   16.36,
+   17.16,
+   19.36,
+   21.62,
+   23.66,
+   26.23,
+   27.6,
+   29.06,
+   30.72,
+   31.66,
+   34.04,
+   35.13,
+   36.34,
+   37.43,
+   39.57,
+   40.7,
+   41.94,
+   44.82,
+   46.7,
+   49.9
+  ],
+  "start": 0,
+  "instagram": "he used to be different - wirea"
+ },
+ "drop": 3.52,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "look": "gym-moody",
+  "intensity": 0.92,
+  "auto": false,
+  "match_strength": 0,
+  "protect_skin": false,
+  "denoise": "auto"
+ },
+ "finish": {
+  "grain": 4,
+  "vignette": 0.3,
+  "sharpen": 0.15,
+  "legal": "strict"
+ },
+ "ambience": 0.45,
+ "shots": [
+  {
+   "clip": "c15",
+   "role": "hook",
+   "beats": 1,
+   "hit": 30.5,
+   "in": 29.9,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.15
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "wraps wrists in the light",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "id": "s01",
+   "out": 32.4667,
+   "start": 0.0,
+   "end": 2.567,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.49,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "DIFFERENT",
+     "layer": "behind",
+     "y": 0.17,
+     "h": 0.2,
+     "at": 0.15
+    },
+    {
+     "word": "BACK THEN",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 1.1
+    }
+   ]
+  },
+  {
+   "clip": "c01",
+   "role": "story",
+   "beats": 1,
+   "hit": 19.4,
+   "in": 19.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "hood up at the lockers",
+   "id": "s02",
+   "out": 19.9667,
+   "start": 2.567,
+   "end": 3.533,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.75,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c05",
+   "role": "drop",
+   "beats": 1,
+   "hit": 36.0,
+   "in": 34.7,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "dumbbell press, close",
+   "punch": [
+    {
+     "at": 36.0,
+     "amount": 0.05
+    }
+   ],
+   "id": "s03",
+   "out": 36.3,
+   "start": 3.533,
+   "end": 5.133,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.61,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "TOO KIND",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.12,
+     "at": 0.15
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c11",
+   "role": "build",
+   "beats": 1,
+   "hit": 87.8,
+   "in": 87.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "chest press machine",
+   "id": "s04",
+   "out": 88.7,
+   "start": 5.133,
+   "end": 6.833,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.54,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c12",
+   "role": "build",
+   "beats": 1,
+   "hit": 65.6,
+   "in": 65.0,
+   "cx": 0.52,
+   "cy": 0.5,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "cable fly against the light",
+   "id": "s05",
+   "out": 66.1667,
+   "start": 6.833,
+   "end": 8.0,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.55,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c13",
+   "role": "build",
+   "beats": 1,
+   "hit": 43.4,
+   "in": 42.7,
+   "cx": 0.45,
+   "cy": 0.55,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "cable fly",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "id": "s06",
+   "out": 44.8667,
+   "start": 8.0,
+   "end": 10.167,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.56,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "LOST",
+     "layer": "behind",
+     "y": 0.2,
+     "h": 0.18,
+     "at": 0.15
+    },
+    {
+     "word": "IT ALL",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 0.95
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c05",
+   "role": "build",
+   "beats": 1,
+   "hit": 50.6,
+   "in": 49.9,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "press, close",
+   "id": "s07",
+   "out": 51.1333,
+   "start": 10.167,
+   "end": 11.4,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.62,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c03",
+   "role": "build",
+   "beats": 1,
+   "hit": 48.0,
+   "in": 47.5,
+   "cx": 0.45,
+   "cy": 0.5,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "incline press",
+   "id": "s08",
+   "out": 48.5333,
+   "start": 11.4,
+   "end": 12.433,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.88,
+    "denoise": "off",
+    "wb_confidence": 0.4860019207000734,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c11",
+   "role": "build",
+   "beats": 1,
+   "hit": 34.9,
+   "in": 34.5,
+   "cx": 0.5,
+   "cy": 0.4,
+   "tight": 0.85,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "press, face",
+   "id": "s09",
+   "out": 35.3667,
+   "start": 12.433,
+   "end": 13.3,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.55,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c06",
+   "role": "story",
+   "beats": 1,
+   "hit": 28.4,
+   "in": 27.6,
+   "cx": 0.6,
+   "cy": 0.5,
+   "tight": 0.9,
+   "grade": {
+    "exposure": 0.4
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "sits alone between sets",
+   "zoom": [
+    1,
+    1.06
+   ],
+   "cutout": "person",
+   "id": "s10",
+   "out": 30.6667,
+   "start": 13.3,
+   "end": 16.367,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.81,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "NO ONE",
+     "layer": "behind",
+     "y": 0.2,
+     "h": 0.2,
+     "at": 0.3
+    },
+    {
+     "word": "NOTICED",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 1.3
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c13",
+   "role": "build",
+   "beats": 1,
+   "hit": 48.4,
+   "in": 48.0,
+   "cx": 0.45,
+   "cy": 0.55,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "fly, peak squeeze",
+   "id": "s11",
+   "out": 48.8,
+   "start": 16.367,
+   "end": 17.167,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.55,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c05",
+   "role": "climax",
+   "beats": 1,
+   "hit": 42.2,
+   "in": 41.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "last heavy press",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "id": "s12",
+   "out": 43.2,
+   "start": 17.167,
+   "end": 19.367,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.61,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c11",
+   "role": "climax",
+   "beats": 1,
+   "hit": 99.0,
+   "in": 98.0,
+   "cx": 0.5,
+   "cy": 0.4,
+   "tight": 0.85,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "grinding press",
+   "id": "s13",
+   "out": 100.2667,
+   "start": 19.367,
+   "end": 21.633,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.54,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c14",
+   "role": "story",
+   "beats": 1,
+   "hit": 6.5,
+   "in": 5.0,
+   "cx": 0.6,
+   "cy": 0.45,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.1
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "turns to the camera in the light",
+   "id": "s14",
+   "out": 7.0333,
+   "start": 21.633,
+   "end": 23.667,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.85,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "BROKEN?",
+     "layer": "behind",
+     "y": 0.17,
+     "h": 0.2,
+     "at": 0.2,
+     "maxw": 0.74,
+     "x": 0.39
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c15",
+   "role": "ending",
+   "beats": 1,
+   "hit": 35.0,
+   "in": 34.3,
+   "cx": 0.55,
+   "cy": 0.45,
+   "tight": 0.9,
+   "grade": {
+    "exposure": 0.1
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "lit profile",
+   "zoom": [
+    1,
+    1.06
+   ],
+   "id": "s15",
+   "out": 36.8667,
+   "start": 23.667,
+   "end": 26.233,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.58,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "WHAT",
+     "layer": "behind",
+     "y": 0.17,
+     "h": 0.17,
+     "at": 0.2
+    },
+    {
+     "word": "CHANGED?",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 1.0
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c07",
+   "role": "build",
+   "beats": 1,
+   "hit": 97.7,
+   "in": 96.5,
+   "cx": 0.5,
+   "cy": 0.55,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.5
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "heavy dumbbells",
+   "id": "s16",
+   "out": 97.8667,
+   "start": 26.233,
+   "end": 27.6,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.67,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c11",
+   "role": "build",
+   "beats": 1,
+   "hit": 103.4,
+   "in": 102.4,
+   "cx": 0.5,
+   "cy": 0.4,
+   "tight": 0.85,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "grinding press",
+   "id": "s17",
+   "out": 103.8667,
+   "start": 27.6,
+   "end": 29.067,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.54,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c10",
+   "role": "build",
+   "beats": 1,
+   "hit": 29.8,
+   "in": 28.6,
+   "cx": 0.48,
+   "cy": 0.5,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "machine press, wide",
+   "id": "s18",
+   "out": 30.2667,
+   "start": 29.067,
+   "end": 30.733,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.61,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c12",
+   "role": "build",
+   "beats": 1,
+   "hit": 84.9,
+   "in": 84.4,
+   "cx": 0.52,
+   "cy": 0.5,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "cable fly against the light",
+   "id": "s19",
+   "out": 85.3333,
+   "start": 30.733,
+   "end": 31.667,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.6,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c01",
+   "role": "story",
+   "beats": 1,
+   "hit": 43.6,
+   "in": 42.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "pulls the hood off",
+   "id": "s20",
+   "out": 44.3667,
+   "start": 31.667,
+   "end": 34.033,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.82,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "YEARS",
+     "layer": "behind",
+     "y": 0.3,
+     "h": 0.16,
+     "at": 0.2,
+     "maxw": 0.41,
+     "x": 0.225
+    },
+    {
+     "word": "WASTED",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 1.0
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c03",
+   "role": "build",
+   "beats": 1,
+   "hit": 87.5,
+   "in": 87.0,
+   "cx": 0.45,
+   "cy": 0.5,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "incline press",
+   "id": "s21",
+   "out": 88.1,
+   "start": 34.033,
+   "end": 35.133,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.91,
+    "denoise": "off",
+    "wb_confidence": 0.478396248817444,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c13",
+   "role": "build",
+   "beats": 1,
+   "hit": 71.8,
+   "in": 71.0,
+   "cx": 0.45,
+   "cy": 0.55,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "fly, open",
+   "id": "s22",
+   "out": 72.2,
+   "start": 35.133,
+   "end": 36.333,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.59,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c07",
+   "role": "build",
+   "beats": 1,
+   "hit": 107.4,
+   "in": 106.4,
+   "cx": 0.5,
+   "cy": 0.55,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.5
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "heavy dumbbells, second rep",
+   "id": "s23",
+   "out": 107.5,
+   "start": 36.333,
+   "end": 37.433,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.64,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c11",
+   "role": "climax",
+   "beats": 1,
+   "hit": 110.5,
+   "in": 109.0,
+   "cx": 0.5,
+   "cy": 0.4,
+   "tight": 0.85,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "face in the last rep",
+   "cutout": "person",
+   "id": "s24",
+   "out": 111.1333,
+   "start": 37.433,
+   "end": 39.567,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.54,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "TAKE THEM",
+     "layer": "behind",
+     "y": 0.17,
+     "h": 0.2,
+     "at": 0.2
+    },
+    {
+     "word": "BACK",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 1.0
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c05",
+   "role": "climax",
+   "beats": 1,
+   "hit": 53.3,
+   "in": 52.6,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "press, close",
+   "id": "s25",
+   "out": 53.7333,
+   "start": 39.567,
+   "end": 40.7,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.6,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c10",
+   "role": "climax",
+   "beats": 1,
+   "hit": 47.5,
+   "in": 46.8,
+   "cx": 0.48,
+   "cy": 0.5,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "last press",
+   "id": "s26",
+   "out": 48.0333,
+   "start": 40.7,
+   "end": 41.933,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.63,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   }
+  },
+  {
+   "clip": "c10",
+   "role": "story",
+   "beats": 1,
+   "hit": 68.3,
+   "in": 66.75,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "walks out into the light",
+   "id": "s27",
+   "out": 69.65,
+   "start": 41.933,
+   "end": 44.833,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.6,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "HELL",
+     "layer": "front",
+     "y": 0.69,
+     "h": 0.12,
+     "at": 0.9
+    },
+    {
+     "word": "CAN WAIT",
+     "layer": "front",
+     "y": 0.81,
+     "h": 0.1,
+     "at": 1.6
+    }
+   ],
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c15",
+   "role": "story",
+   "beats": 1,
+   "hit": 22.2,
+   "in": 21.4,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.12
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "wraps in the sun",
+   "id": "s28",
+   "out": 23.2667,
+   "start": 44.833,
+   "end": 46.7,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.49,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "enter": "dissolve"
+  },
+  {
+   "clip": "c15",
+   "role": "ending",
+   "beats": 1,
+   "hit": 45.0,
+   "in": 42.2,
+   "cx": 0.55,
+   "cy": 0.48,
+   "tight": 0.95,
+   "grade": {
+    "exposure": 0.1
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "finished, looks into the sun",
+   "zoom": [
+    1,
+    1.06
+   ],
+   "id": "s29",
+   "out": 45.4,
+   "start": 46.7,
+   "end": 49.9,
+   "grade_info": {
+    "skin_guard": 1.0,
+    "noise": 0.57,
+    "denoise": "off",
+    "wb_confidence": 1.0,
+    "likely_log": false
+   },
+   "text": [
+    {
+     "word": "BUILT",
+     "layer": "behind",
+     "y": 0.135,
+     "h": 0.17,
+     "at": 0.25
+    },
+    {
+     "word": "AGAIN",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.1,
+     "at": 1.3
+    }
+   ],
+   "enter": "dissolve"
+  }
+ ],
+ "sfx": [],
+ "audio": {
+  "lufs": -20,
+  "tp": -3
+ },
+ "duration": 49.9,
+ "text_style": "soft",
+ "melt": 12
+}

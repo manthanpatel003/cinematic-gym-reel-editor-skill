@@ -27,24 +27,26 @@ def probe(f):
 def make_proxy(f, m):
     """480p, 15 fps proxy; scales on the video chip and falls back to software."""
     out = m["proxy"][:-4] + ".part.mp4"
-    enc = ["-c:v", "h264_videotoolbox", "-b:v", "1800k", "-g", "15", "-c:a", "aac", "-b:a", "96k", out]
+    enc = [*h264("1800k"), "-g", "15", "-c:a", "aac", "-b:a", "96k", out]
     r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream_side_data=rotation", "-of", "csv=p=0", f], capture_output=True, text=True).stdout
     rot = int(float((r.replace(",", " ").split() or ["0"])[0])) % 360
     turn = {0: "", 270: "transpose=1,", 90: "transpose=2,", 180: "hflip,vflip,"}.get(rot)
     w, h = (m["height"], m["width"]) if rot in (90, 270) else (m["width"], m["height"])
     k = 480 / min(w, h)
+    mac = sys.platform == "darwin"
     even = lambda v: int(round(v * k / 2)) * 2
     try:
-        if turn is None:
-            raise ValueError("odd rotation")
+        if turn is None or not mac:
+            raise ValueError("no video chip path")
         ff(["-display_rotation", "0", "-hwaccel", "videotoolbox", "-hwaccel_output_format", "videotoolbox_vld", "-i", f, "-map", "0:v:0", "-map", "0:a:0?",
             "-vf", f"fps=15,scale_vt=w={even(w)}:h={even(h)},hwdownload,format=nv12,{turn}format=yuv420p"] + enc)
     except BaseException as e:
         if isinstance(e, KeyboardInterrupt):
             raise
         sc = "scale=480:-2" if m["height"] >= m["width"] else "scale=-2:480"
-        print("software proxy:", os.path.basename(f))
-        ff(["-hwaccel", "videotoolbox", "-i", f, "-map", "0:v:0", "-map", "0:a:0?", "-vf", f"fps=15,{sc},format=yuv420p"] + enc)
+        if mac:
+            print("software proxy:", os.path.basename(f))
+        ff([*(["-hwaccel", "videotoolbox"] if mac else []), "-i", f, "-map", "0:v:0", "-map", "0:a:0?", "-vf", f"fps=15,{sc},format=yuv420p"] + enc)
     os.replace(out, m["proxy"])
 
 

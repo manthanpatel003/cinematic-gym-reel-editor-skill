@@ -2,16 +2,14 @@
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 import cv2, numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
+import fonts
 from common import *
 import grade as G, looks as LK
 
 
 def font(n):
-    for f in ("/System/Library/Fonts/HelveticaNeue.ttc", "/System/Library/Fonts/Helvetica.ttc"):
-        if os.path.exists(f):
-            return ImageFont.truetype(f, n)
-    return ImageFont.load_default()
+    return fonts.font("HelveticaNeue.ttc", n)
 
 
 def pick(edl, n):

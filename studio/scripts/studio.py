@@ -10,7 +10,7 @@ def doctor():
         nonlocal ok; ok &= bool(good); print(f"[{'ok' if good else 'MISSING'}] {n}" + (f"  {hint}" if not good else ""))
     line("video-studio engine: " + ENGINE, True)
     for t in ("ffmpeg", "ffprobe"):
-        line(t, shutil.which(t), "brew install ffmpeg")
+        line(t, shutil.which(t), {"darwin": "brew install ffmpeg", "win32": "winget install Gyan.FFmpeg, then open a new terminal"}.get(sys.platform, "sudo apt install ffmpeg"))
     for m in ("numpy", "scipy", "cv2", "PIL", "librosa", "scenedetect", "mediapipe"):
         try:
             importlib.import_module(m); line(m, True)
@@ -21,7 +21,9 @@ def doctor():
         line("filter " + f, f" {f} " in fl)
     print("[info] HDR clips:", "supported by zscale" if " zscale " in fl else "not supported by this FFmpeg build; SDR footage only")
     line("pose model", os.path.exists(path("config", "models", "pose_landmarker_lite.task")), "optional: motion-only rep detection is used")
-    line("person cutout for mask flash", os.path.exists(path("bin", "personmask")) or shutil.which("swiftc"), "xcode-select --install")
+    import cutout, fonts
+    print("[info] cutouts:", "Apple Vision" if cutout.backend() == "vision" else "MediaPipe (body only; on a Mac, xcode-select --install gives finer ones)")
+    f, same = fonts.find("Impact.ttf"); print("[info] big-word font:", f or "none found", "" if same else "(install Impact or Anton for the intended look)")
     free = shutil.disk_usage(ROOT).free / 1e9
     line(f"disk space {free:.0f} GB free", free > 8, "free at least 8 GB")
     return ok

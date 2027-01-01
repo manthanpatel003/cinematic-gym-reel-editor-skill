@@ -141,7 +141,7 @@ def qc(project, v=None):
         ref = np.zeros(len(env)); fr = 22050 / 128
         for b in beats:
             k = int(round((b - st) * fr))
-            if 0 <= k < len(ref):
+            if .13 * fr < k < len(ref):  # the file starting is not a drum hit
                 ref[max(0, k - 2):k + 3] = 1
         lags = range(-int(0.12 * fr), int(0.12 * fr) + 1)
         c = [float((np.roll(env, -l) * ref).sum()) for l in lags]

@@ -1,0 +1,466 @@
+{
+ "project": "gym-mix30",
+ "style": "dark-cinematic",
+ "fps": 30,
+ "target_duration": 17.4,
+ "music": {
+  "bpm": 92,
+  "beats": [
+   13.83,
+   15.58,
+   16.44,
+   17.54,
+   18.53,
+   18.79,
+   19.05,
+   20.8,
+   21.77,
+   22.76,
+   23.41,
+   24.01,
+   24.27,
+   26.01,
+   26.88,
+   27.97,
+   28.63,
+   29.48,
+   31.23
+  ],
+  "start": 13.83,
+  "volume": 0.9,
+  "instagram": "Rap Killa - Karan Aujla, Mxrci, Azaad 4L"
+ },
+ "drop": 5.22,
+ "size": [
+  1080,
+  1920
+ ],
+ "grade": {
+  "look": "gym-moody",
+  "intensity": 0.92,
+  "auto": false,
+  "match_strength": 0,
+  "protect_skin": false,
+  "denoise": "auto"
+ },
+ "finish": {
+  "grain": 4,
+  "vignette": 0.3,
+  "sharpen": 0.15,
+  "legal": "strict"
+ },
+ "ambience": 0.3,
+ "sfx": [],
+ "audio": {
+  "lufs": -14,
+  "tp": -1.5
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "clip": "c211",
+   "role": "hook",
+   "beats": 1,
+   "hit": 110.05,
+   "in": 109.6,
+   "cx": 0.5,
+   "cy": 0.33,
+   "tight": 0.46,
+   "grade": {
+    "exposure": 0.4
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "hook: grinding press, face",
+   "text": [
+    {
+     "word": "NO",
+     "layer": "behind",
+     "y": 0.17,
+     "h": 0.22,
+     "at": 0
+    }
+   ],
+   "zoom": [
+    1,
+    1.1
+   ]
+  },
+  {
+   "id": "s02",
+   "clip": "c121",
+   "role": "lift",
+   "beats": 1,
+   "hit": 85.0,
+   "in": 84.55,
+   "cx": 0.42,
+   "cy": 0.55,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "squat, into the hole",
+   "enter": "whip",
+   "text": [
+    {
+     "word": "WEAK",
+     "layer": "behind",
+     "y": 0.2,
+     "h": 0.2,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "clip": "c205",
+   "role": "lift",
+   "beats": 1,
+   "hit": 35.35,
+   "in": 34.9,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.5
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "dumbbell press",
+   "enter": "whip"
+  },
+  {
+   "id": "s04",
+   "clip": "c215",
+   "role": "lift",
+   "beats": 1,
+   "hit": 30.4,
+   "in": 29.95,
+   "cx": 0.5,
+   "cy": 0.42,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.12
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "wraps wrists in the sun",
+   "enter": "pop",
+   "text": [
+    {
+     "word": "DAYS",
+     "layer": "behind",
+     "y": 0.2,
+     "h": 0.2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "clip": "c307",
+   "role": "lift",
+   "beats": 1,
+   "hit": 73.2,
+   "in": 73.15,
+   "cx": 0.2,
+   "cy": 0.415,
+   "tight": 0.45,
+   "grade": {
+    "exposure": 0.2
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "face",
+   "enter": "whip"
+  },
+  {
+   "id": "s06",
+   "clip": "c205",
+   "role": "lift",
+   "beats": 1,
+   "hit": 50.349999999999994,
+   "in": 50.3,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.5
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "press, close"
+  },
+  {
+   "id": "s07",
+   "clip": "c123",
+   "role": "drop",
+   "beats": 1,
+   "hit": 82.35000000000001,
+   "in": 81.9,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.25
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "DROP: top set squat",
+   "enter": "bloom",
+   "text": [
+    {
+     "word": "LEGS",
+     "layer": "behind",
+     "y": 0.2,
+     "h": 0.24,
+     "at": 0.15
+    }
+   ],
+   "zoom": [
+    1.08,
+    1
+   ]
+  },
+  {
+   "id": "s08",
+   "clip": "c119",
+   "role": "lift",
+   "beats": 1,
+   "hit": 8.95,
+   "in": 8.5,
+   "cx": 0.6,
+   "cy": 0.45,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.1
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "loads the plate",
+   "enter": "zoomblur"
+  },
+  {
+   "id": "s09",
+   "clip": "c211",
+   "role": "lift",
+   "beats": 1,
+   "hit": 87.65,
+   "in": 87.2,
+   "cx": 0.5,
+   "cy": 0.36,
+   "tight": 0.62,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "chest press",
+   "enter": "zoomblur",
+   "text": [
+    {
+     "word": "CHEST",
+     "layer": "behind",
+     "y": 0.17,
+     "h": 0.18,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "clip": "c207",
+   "role": "lift",
+   "beats": 1,
+   "hit": 97.05,
+   "in": 96.6,
+   "cx": 0.5,
+   "cy": 0.55,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.5
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "heavy dumbbells",
+   "enter": "whip"
+  },
+  {
+   "id": "s11",
+   "clip": "c213",
+   "role": "lift",
+   "beats": 1,
+   "hit": 43.35,
+   "in": 42.9,
+   "cx": 0.45,
+   "cy": 0.55,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.3
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "fly squeeze",
+   "enter": "pop"
+  },
+  {
+   "id": "s12",
+   "clip": "c312",
+   "role": "lift",
+   "beats": 1,
+   "hit": 109.45,
+   "in": 109.4,
+   "cx": 0.52,
+   "cy": 0.4,
+   "tight": 0.72,
+   "grade": {
+    "exposure": 0.45
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "face, pushdown "
+  },
+  {
+   "id": "s13",
+   "clip": "c316",
+   "role": "lift",
+   "beats": 1,
+   "hit": 31.2,
+   "in": 30.75,
+   "cx": 0.35,
+   "cy": 0.5,
+   "tight": 1,
+   "grade": {
+    "exposure": 0.1
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "DROP 2: back opens",
+   "enter": "bloom",
+   "text": [
+    {
+     "word": "BACK",
+     "layer": "behind",
+     "y": 0.2,
+     "h": 0.27,
+     "at": 0.15
+    }
+   ],
+   "zoom": [
+    1.08,
+    1
+   ]
+  },
+  {
+   "id": "s14",
+   "clip": "c305",
+   "role": "lift",
+   "beats": 1,
+   "hit": 39.95,
+   "in": 39.5,
+   "cx": 0.58,
+   "cy": 0.42,
+   "tight": 0.8,
+   "grade": {
+    "exposure": 0.35
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "pulldown",
+   "enter": "whip"
+  },
+  {
+   "id": "s15",
+   "clip": "c123",
+   "role": "lift",
+   "beats": 1,
+   "hit": 83.15,
+   "in": 82.7,
+   "cx": 0.5,
+   "cy": 0.5,
+   "tight": 0.85,
+   "grade": {
+    "exposure": 0.25
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "drives up out of the squat",
+   "enter": "whip"
+  },
+  {
+   "id": "s16",
+   "clip": "c308",
+   "role": "lift",
+   "beats": 1,
+   "hit": 42.800000000000004,
+   "in": 42.35,
+   "cx": 0.5,
+   "cy": 0.48,
+   "tight": 0.7,
+   "grade": {
+    "exposure": 0.2
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "row",
+   "enter": "pop"
+  },
+  {
+   "id": "s17",
+   "clip": "c213",
+   "role": "lift",
+   "beats": 1,
+   "hit": 71.65,
+   "in": 71.2,
+   "cx": 0.45,
+   "cy": 0.55,
+   "tight": 0.75,
+   "grade": {
+    "exposure": 0.4
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "fly",
+   "enter": "zoomblur",
+   "zoom": [
+    1,
+    1.08
+   ]
+  },
+  {
+   "id": "s18",
+   "clip": "c215",
+   "role": "ending",
+   "beats": 1,
+   "hit": 42.650000000000006,
+   "in": 42.2,
+   "cx": 0.68,
+   "cy": 0.44,
+   "tight": 0.82,
+   "grade": {
+    "exposure": 0.1
+   },
+   "audio": "keep",
+   "volume": 0.4,
+   "why": "finished, looks into the sun",
+   "enter": "bloom",
+   "text": [
+    {
+     "word": "REPEAT",
+     "layer": "front",
+     "y": 0.8,
+     "h": 0.13,
+     "at": 0.35,
+     "w": 0.85
+    }
+   ],
+   "zoom": [
+    1,
+    1.06
+   ]
+  }
+ ],
+ "duration": 17.4
+}

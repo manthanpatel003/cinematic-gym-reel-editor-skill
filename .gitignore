@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+studio/bin/
+studio/input/
+studio/output/
+studio/working/
+studio/reports/
+studio/research/
+studio/assets/music/
+studio/assets/lut/.*

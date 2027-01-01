@@ -1,20 +1,11 @@
 """Depth text: huge words behind the athlete, in front of them, or both, using a cutout that includes what they hold."""
 import glob, os, shutil, subprocess
 import cv2, numpy as np
-from PIL import Image, ImageDraw, ImageFont
-import maskflash
+from PIL import Image, ImageDraw
+import cutout, fonts
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-BIN = os.path.join(HERE, "..", "bin", "subjectmask")
-FONT = "/System/Library/Fonts/Supplemental/Impact.ttf"
+FONT = "Impact.ttf"
 CREAM = (238, 232, 218)
-
-
-def tool():
-    if not os.path.exists(BIN):
-        os.makedirs(os.path.dirname(BIN), exist_ok=True)
-        subprocess.run(["swiftc", "-O", f"{HERE}/subjectmask.swift", "-o", BIN], check=True)
-    return BIN
 
 
 def cutouts(src, a, n, d, W, H, fps, person=False):
@@ -23,7 +14,7 @@ def cutouts(src, a, n, d, W, H, fps, person=False):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{(a - .5) / fps if a else 0:.4f}", "-i", src, "-frames:v", str(n), "-vf", f"scale={W // 2}:-2", f"{d}/f%04d.png"], check=True)
     fs = sorted(glob.glob(f"{d}/f????.png"))
     for i in range(0, len(fs), 40):
-        subprocess.run([maskflash.tool() if person else tool(), d, *fs[i:i + 40]], check=True, capture_output=True)
+        (cutout.people if person else cutout.subjects)(d, fs[i:i + 40])
     out, last = [], None
     for f in fs:
         m = [cv2.imread(x, 0).astype(np.float32) / 255 for x in sorted(glob.glob(f[:-4] + "_*.png"))]
@@ -40,7 +31,7 @@ def cutouts(src, a, n, d, W, H, fps, person=False):
 
 def plate(t, W, H):
     """Word drawn at its final size: alpha 0..1, stretched to the asked width and height."""
-    f = ImageFont.truetype(t.get("font", FONT), 600)
+    f = fonts.font(t.get("font", FONT), 600)
     x0, y0, x1, y1 = f.getbbox(t["word"])
     im = Image.new("L", (x1 - x0, y1 - y0), 0)
     ImageDraw.Draw(im).text((-x0, -y0), t["word"], 255, font=f)

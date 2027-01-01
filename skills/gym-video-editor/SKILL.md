@@ -6,10 +6,13 @@ description: "Edits the user's gym and workout footage into finished Instagram r
 # Gym video editor
 
 Studio: `~/Movies/GymVideoStudio`. Command: `G=~/Movies/GymVideoStudio/gvs` (`$G -h`).
+Same folder on macOS, Windows and Linux. In Windows PowerShell use `gvs.cmd`; in Git Bash use `gvs`. Cutouts use Apple Vision on a Mac and MediaPipe elsewhere: MediaPipe needs most of the body in frame and leaves out held weights, so on cropped or close shots put words in `front`.
 It drives the `video-studio` plugin engine. Don't rebuild what that does.
 
 ## Direction
 They are not a teacher. Reels are cinematic, motivational, or a hard truth about being a man, shown over real lifts. No tutorials or tips.
+
+**Main format for reach:** 6-8 s, one original line about a daily gym struggle or joke in the viewer's own language (for India: Hinglish), big readable text, a bright clear lift. How to build it: `modules/hook-generation.md`. Mix: mostly this, about one dark cinematic reel a week, until the user's own numbers say otherwise. Their request for a given reel always wins.
 
 ## Modules: read the one the task needs
 | Ask | File |
@@ -26,12 +29,16 @@ They are not a teacher. Reels are cinematic, motivational, or a hard truth about
 ## What this user likes
 - **Colour:** the leg-day grade, "perfect". It is the default. Details and exposure values: `references/look.md`.
 - **Reference reel:** `examples/backday-mask-flash.edl.json`, vertical, 25 s. They called it perfect. Start from its flashes, pace and colour. They did not like the wide leg-style back day.
-- **Length:** they asked for about 50 s when a lot was filmed that day; 25 s is the reference length. Say that shorter reels reached more new people, then do what they choose.
+- **Length:** 6-8 s for the one-line format above, 11-13 s for a lift or cinematic reel. Longer only when asked; check `instagram-insights` for this account's best length.
 - **Favourite look: hard sun on the body.** A beam of daylight across the shirt, arm and face, everything else near black. Look for these shots first and use them for the hook and the ending. Details: `references/look.md`.
 - **Text:** big words behind and in front of the body, loved: `references/depth-text.md`.
-- **Flash:** white body silhouettes, not plain white frames: `references/mask-flash.md`.
+- **Black theme, small thin text, no cutouts:** `references/black-look.md`. For quote and truth reels.
+- **Change the effects from reel to reel:** `references/new-effects.md`. The Edits app has more: `references/edits-app.md`. One-tap presets look cheap; copy techniques from big edits instead: `references/viral-gym-edits.md`.
+- **Flash:** white body silhouettes, not plain white frames: `references/mask-flash.md`. Fast songs only. Soft songs get soft cuts and words tied to the song's mood: end of `references/depth-text.md`.
+- **Blink, whip, zoom blur, trails, and following a song's drop:** `references/moves.md`.
+- **Short styles for India:** `references/india-short-styles.md`.
 - **Sound:** real gym sound only. No added thuds, risers, drops or clanks unless asked.
-- **Music:** pick the song and put it in for them with the Edits app: `modules/audio-discovery.md`. International only: no Hindi, film or other one-country songs, nothing cringe. Trend started within a week, best 1-2 days. Timing: `references/timing.md`.
+- **Music:** pick the song and put it in for them with the Edits app: `modules/audio-discovery.md`. Choose for reach in the user's country; nothing cringe, and no love songs on gym edits unless asked. Check what the song is about first. Trend started within a week, best 1-2 days. Timing: `references/timing.md`.
 - **Shots:** face and equipment both visible, the hoodie walk, warm-up and jumps as the build-up, poses near the end, walking out into the light as the ending.
 - **Never play or open the video on their Mac.** Send it as an attachment and offer to copy it to the phone.
 - **Length and timing:** read the `instagram-insights` skill before planning.
@@ -63,7 +70,7 @@ Finished edits to copy from: `examples/legday-wide.edl.json`, `examples/backday-
 8. **Build and check.** `$G build NAME`, then `$G qc NAME`, then `$G flashes NAME`. View the QC sheets and `flashes.png`. A fail is fixed, never explained away or loosened.
    - Expected warnings: crushed shadows (dark look), loudness about -20 (no music in the file), skin list on warm shots. Look at the frames before calling them fine.
 9. **Deliver.** `$G review NAME --notes "what was seen"`, send the newest `output/review/NAME_vNN.mp4` as an attachment. Over 30 MB it shows only in the desktop app: say so. On a yes, `adb push` to `/sdcard/Movies/<clear-name>.mp4` under a new name, compare `md5sum`, and trigger the media scan.
-   - Play one short system sound (`afplay /System/Library/Sounds/Glass.aiff`) when the reel is done, then ask once for the posting time, 9 AM by default.
+   - Play one short system sound (Mac: `afplay /System/Library/Sounds/Glass.aiff`; Windows PowerShell: `[console]::beep(880,200)`; Linux: `paplay` with a system sound) when the reel is done, then ask once for the posting time, 9 AM by default.
 10. **Publishing package.** Fill `reports/NAME/package.json`, then `$G package NAME`. It refuses missing parts, stale phrases, undated songs and unsourced weights. Send the best combination, not all of it.
 11. **After they approve:** `$G approve NAME` for the final and reports, `$G feedback NAME "their words"`.
 
