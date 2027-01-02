@@ -25,6 +25,9 @@ with tempfile.TemporaryDirectory() as d:
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "fast.py"), src, f"{d}/fast.mp4", spec], check=True)
     assert count(f"{d}/fast.mp4") == N; print("ok fast cuts")
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "fast.py"), src, f"{d}/fast.jpg", spec, "0.1,0.5,1.1,1.5"], check=True)
+    ct = f"{d}/text.json"; open(ct, "w").write('{"lines":["Bro to Bro,","click all the buttons."],"y":0.2,"size":60}')
+    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "captiontext.py"), src, f"{d}/text.mp4", ct], check=True)
+    assert count(f"{d}/text.mp4") == N; print("ok text block")
     os.makedirs(os.path.join(ROOT, "config"), exist_ok=True); cfg = os.path.join(ROOT, "config", "style-menu.json"); had = os.path.exists(cfg)
     if not had:
         open(cfg, "w").write('{"title":"Test","tiles":[{"n":1,"name":"Punch","status":"ready","src":"%s","t":0.5},{"n":2,"name":"Stills","status":"built","img":"%s","cell":[0,0,4,1]}]}' % (f"{d}/fast.mp4", f"{d}/fast.jpg"))

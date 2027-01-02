@@ -22,6 +22,7 @@ The user's "collection". When they say "show me your collection", "what can you 
 | 10 | Handwriting dialogue, two voices | Recipe | A story told only by text | A handwriting font |
 | 11 | Words that grow from the hand | Film it | Hand push filmed for it, still camera | |
 | 12 | Cover with words behind the body | Recipe | Pose frame, eyes open | Words off the face, inside the middle 3:4 of the frame |
+| 58 | Fixed block of bold serif text, pale yellow, over one locked shot | Tool | One locked shot with dark space above the head | `scripts/captiontext.py` |
 
 ## Flashes and cuts
 | # | Style | Status | Needs | How |
@@ -67,6 +68,7 @@ The user's "collection". When they say "show me your collection", "what can you 
 | 43 | Skin lift after a dark grade | Recipe | Skin too dark | Lift by colour range only, never lighter than the original |
 | 44 | Two worlds, two colours | Recipe | Warm home clip and cold gym clip | Two grades in one reel |
 | 45 | Slow motion | Film it | Filmed at 60 fps or more | Half speed stays sharp; 30 fps clips don't |
+| 59 | Green cinema: olive room, black floor, warm skin | Tool | Dark room; green turf or plants help | look `green-cinema` |
 
 ## Shapes of a reel
 | # | Shape | Needs |
