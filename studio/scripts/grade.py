@@ -153,7 +153,7 @@ def shot_chain(base, cfg, work, hero=None):
                 break
             guard = max(0.45, guard * limit / now)
         if guard < 1:
-            fix += f",eq=saturation={guard:.3f}"
+            fix = ",".join(x for x in (fix, f"eq=saturation={guard:.3f}") if x)
     parts = [{"light": "hqdn3d=1.5:1.2:3:3", "strong": "hqdn3d=3:2.5:5:5"}.get(dn, ""), fix, lk]
     return ",".join(p for p in parts if p), {"skin_guard": round(guard, 2), "noise": round(noise, 2), "denoise": dn, "wb_confidence": stats.get("wb_confidence"), "likely_log": stats.get("likely_log")}
 
