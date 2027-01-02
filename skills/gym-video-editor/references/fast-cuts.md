@@ -9,7 +9,8 @@ Many fast-feeling lift reels are one locked shot with hits on the beat, not many
 | `"stutter": [[13.2, 0.5]]` | Holds every third frame and jumps the zoom for the burst | A drum fill; one or two per reel |
 | `"glitch": [[0, 0.5]]` | Rows slide sideways, red and teal bands, colour split | First half second under a line, or into the drop |
 | `"neg": [15.3]` | Two negative frames | One drum hit; counts toward the flash limit |
-| `"black": [[17.0, 17.2]]` | Black gap | The quiet beat before the drop |
+| `"black": [[17.0, 17.2]]` | Black gap | Fails QC: black frames and frozen frames. Use `dim` |
+| `"dim": [[5.17, 5.63, 0.15]]` | Picture drops to near black but keeps moving | The beat before the drop. Passes QC |
 | `"labels": [{"text","at","until","x","y","h","color","font"}]` | Heavy words with a black edge | The real weight, the day, a series title |
 
 - Stutter holds frames; it never makes a rep faster. Keep it off the hardest point of a rep so the lift still reads as real.

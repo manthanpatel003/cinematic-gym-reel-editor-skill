@@ -35,7 +35,7 @@ The user's "collection". When they say "show me your collection", "what can you 
 | 19 | Stutter frames | Tool | A short burst, 0.3-0.5 s | `fast-cuts.md` |
 | 20 | Block glitch | Tool | First half second, or into the drop | `fast-cuts.md`; block look, not a true datamosh smear |
 | 21 | Negative hit | Tool | A drum hit; counts as a flash | `fast-cuts.md` |
-| 22 | Black gap before the drop | Tool | Quiet beat in the song | `fast-cuts.md` |
+| 22 | Dip to near black before the drop | Tool | The beat before the drop | `fast-cuts.md` `dim`; a pure black gap fails QC |
 | 23 | Shake and colour split | Tool | The drop, a heavy squat | `new-effects.md` |
 | 24 | Colour hit: black and white, then colour | Tool | Strong shirt colour or bare back | `new-effects.md` |
 | 25 | Sun sweep | Tool | Into a sun-lit shot | `new-effects.md` |

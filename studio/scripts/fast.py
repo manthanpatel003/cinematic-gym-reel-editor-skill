@@ -1,6 +1,6 @@
 """Fast-cut effects on a finished video: zoom punch, stutter, block glitch, negative hit, black gap, big labels. Sound copied.
 fast.py IN.mp4 OUT.mp4|SHEET.jpg spec.json [t1,t2,...]   (times = stills only)
-spec: {"punch":[t..],"punch_amount":0.08,"stutter":[[t,seconds]..],"glitch":[[t0,t1]..],"neg":[t..],"black":[[t0,t1]..],
+spec: {"punch":[t..],"punch_amount":0.08,"stutter":[[t,seconds]..],"glitch":[[t0,t1]..],"neg":[t..],"black":[[t0,t1]..],"dim":[[t0,t1,level]..],
        "labels":[{"text":"140 KG","at":0,"until":3,"x":0.5,"y":0.8,"h":0.09,"color":"#E8321C"}]}"""
 import sys,json,subprocess,cv2,numpy as np
 from PIL import Image,ImageDraw
@@ -29,6 +29,8 @@ hold=[None,-1]
 def fx(f,i):
     t=i/FPS
     if inr(t,S.get("black",[])):f=np.zeros_like(f)
+    for d0,d1,*lv in S.get("dim",[]):
+        if d0<=t<d1:f=np.clip(f*max(lv[0] if lv else .15,14/max(f.mean(),1)),0,255).astype(np.uint8)
     for a,d in S.get("stutter",[]):
         if a<=t<a+d:
             k=int((i-round(a*FPS))//3)

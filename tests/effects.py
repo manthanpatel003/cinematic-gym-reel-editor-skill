@@ -21,7 +21,7 @@ with tempfile.TemporaryDirectory() as d:
     m = np.zeros((H, W), np.float32); m[300:700, 200:340] = 1
     maskflash.apply(src, f"{d}/flash.mp4", {k: [("a", "pop", k - 30)] for k in range(27, 30)}, {"a": m}, W, H, 30)
     assert count(f"{d}/flash.mp4") == N; print("ok mask flash")
-    spec = f"{d}/fast.json"; open(spec, "w").write('{"punch":[0.5],"stutter":[[1.0,0.3]],"glitch":[[0,0.3]],"neg":[1.5],"black":[[1.7,1.8]],"labels":[{"text":"140 KG","at":0,"until":2}]}')
+    spec = f"{d}/fast.json"; open(spec, "w").write('{"punch":[0.5],"stutter":[[1.0,0.3]],"glitch":[[0,0.3]],"neg":[1.5],"black":[[1.7,1.8]],"dim":[[1.2,1.4,0.15]],"labels":[{"text":"140 KG","at":0,"until":2}]}')
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "fast.py"), src, f"{d}/fast.mp4", spec], check=True)
     assert count(f"{d}/fast.mp4") == N; print("ok fast cuts")
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "fast.py"), src, f"{d}/fast.jpg", spec, "0.1,0.5,1.1,1.5"], check=True)
