@@ -8,6 +8,12 @@ None of the reels studied is built on a one-tap filter.
 - Locked camera: the lifter appears in the empty gym; a clone rises as another wipes away; each rep from a new angle.
 - White body on the hit, giant red word behind a deadlift.
 - Vanish and reappear, negative flash on beats.
+- One locked shot of a heavy pull, a red weight label, zoom hits on the beat.
+- Half a second to six seconds of red and teal glitch on black under one small line, then the lift.
+- Close-ups of plates, hands and shoes in stutter bursts, one tiny line.
+- A new angle per rep, a lens-cover wipe, a white hand flash, an eye close-up.
+
+In one week of deadlift posts, most of the high-like reels were one or two long shots; fast-cut ones were few. Tools for the fast ones: `fast-cuts.md`.
 
 Shared: one sentence that means something, one word per beat, two text colours, dark picture, black gap before the drop.
 

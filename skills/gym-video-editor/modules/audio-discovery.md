@@ -3,7 +3,7 @@
 2. Take songs from recent reels in the same style. Open `instagram.com/reels/audio/ID/`: it shows the exact reel count. Save it: `$G song LINK "Title" "Artist" 15K --fit "..."`.
 3. **Rising** needs two counts on different days. With one count, say how many of its top 12 reels are under 14 days old, and call that "in use now", not "trending".
 4. Crowding: under 50K reels open, 200K+ crowded, 1M+ very crowded. A crowded song can still fit; say so.
-5. Give at least 5 when the evidence allows, ranked by fit with the edit, recent use, crowding, then availability. Say which second of the video the drop should land on.
+5. Give up to three, ranked by fit with the edit, recent use, crowding, then availability. Say which second of the video the drop should land on.
 6. Availability was seen on the user's own account on the web. The phone app can differ, and a business account has fewer songs: they check in the app before posting.
 7. Never download or rip songs. Add them with the Edits app, below.
 

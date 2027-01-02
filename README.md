@@ -31,7 +31,7 @@ Then in Claude Code: `/gym-video-editor` and say where the clips are.
 |---|---|
 | `skills/gym-video-editor` | The editing skill, its guides and example edits |
 | `skills/instagram-insights` | Reads your own reel numbers; `data.md` starts empty |
-| `studio` | The `gvs` command, colour looks and sound effects |
+| `studio` | The `gvs` command, colour looks, sound effects, fast-cut effects (`scripts/fast.py`) and the style menu (`scripts/menu.py`) |
 | `tests` | Checks run on all three systems for every change |
 
 No footage, music or account data is included. `studio/config/models/pose_landmarker_lite.task` is Google MediaPipe's pose model.

@@ -1,0 +1,7 @@
+{"title": "Your style menu: say the numbers",
+ "foot": "Full list with what each needs: references/style-library.md in the skill.",
+ "tiles": [
+  {"n": 13, "name": "White body flash", "status": "built", "src": "~/Movies/GymVideoStudio/output/review/backday_v01.mp4", "t": 10.1, "pick": "white"},
+  {"n": 19, "name": "Stutter frames", "status": "ready", "img": "~/Movies/GymVideoStudio/assets/style-menu/fast-test.jpg", "cell": [1, 2, 4, 4]},
+  {"n": 34, "name": "Same pose, gym changes", "status": "film", "img": "~/Pictures/pose-test.jpg"}
+ ]}

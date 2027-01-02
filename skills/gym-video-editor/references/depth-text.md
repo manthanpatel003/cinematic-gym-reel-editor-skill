@@ -1,6 +1,6 @@
 # Big text behind and in front of the body
 
-The user loves this effect. Use it in every reel unless they say otherwise.
+The user loves this effect. Not in every reel: rotate it with the other text styles in `style-library.md`.
 
 Per shot: `"text": [{"word","layer","y","h","w","x","at","until"}]`
 - `layer`: `behind` (body and dumbbells cover the letters) or `front`.

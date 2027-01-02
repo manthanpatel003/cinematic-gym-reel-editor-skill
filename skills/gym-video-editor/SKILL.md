@@ -1,6 +1,6 @@
 ---
 name: gym-video-editor
-description: "Edits the user's gym and workout footage into finished Instagram reels in their approved style: dark cinematic leg-day colours, wide or vertical, white-silhouette mask flashes, hoodie jump cuts, full reps timed to a song. Finds the best reps, grades, renders, checks and copies to the phone. Also plans the content: hooks, captions, songs, trend research, colour looks, reel analysis and a full publishing package. Use for /gym-video-editor, 'give me hooks', 'which song', 'compare colour looks', 'analyse my reel', 'publishing package', 'edit my gym video', 'make a gym reel', 'back day / leg day reel', 'same colours as leg day', 'flash effect', 'workout edit', a caption for a gym reel, or when gym clips are handed over."
+description: "Edits the user's gym and workout footage into finished Instagram reels in their approved style: dark cinematic leg-day colours, wide or vertical, white-silhouette mask flashes, hoodie jump cuts, full reps timed to a song. Finds the best reps, grades, renders, checks and copies to the phone. Also plans the content: hooks, captions, songs, trend research, colour looks, reel analysis and a full publishing package. Use for /gym-video-editor, 'give me hooks', 'which song', 'compare colour looks', 'analyse my reel', 'publishing package', 'edit my gym video', 'make a gym reel', 'back day / leg day reel', 'same colours as leg day', 'flash effect', 'workout edit', a caption for a gym reel, 'show me your collection', 'what can you make', 'style menu', 'which effects do you have', or when gym clips are handed over."
 ---
 
 # Gym video editor
@@ -13,6 +13,9 @@ It drives the `video-studio` plugin engine. Don't rebuild what that does.
 They are not a teacher. Reels are cinematic, motivational, or a hard truth about being a man, shown over real lifts. No tutorials or tips.
 
 **Main format for reach:** 6-8 s, one original line about a daily gym struggle or joke in the viewer's own language (for India: Hinglish), big readable text, a bright clear lift. How to build it: `modules/hook-generation.md`. Mix: mostly this, about one dark cinematic reel a week, until the user's own numbers say otherwise. Their request for a given reel always wins.
+
+## The style library
+`references/style-library.md` lists every style, effect, look and reel shape, numbered, each marked Tool, Recipe or Film it, with the footage it needs and a list of what can't be done. On "show me your collection", "what can you make", "menu" or "options": show it (and the picture menu from `scripts/menu.py` if built), and let them pick numbers. Plan every reel from it, and add a row the day something new is learned.
 
 ## Modules: read the one the task needs
 | Ask | File |
@@ -33,7 +36,7 @@ They are not a teacher. Reels are cinematic, motivational, or a hard truth about
 - **Favourite look: hard sun on the body.** A beam of daylight across the shirt, arm and face, everything else near black. Look for these shots first and use them for the hook and the ending. Details: `references/look.md`.
 - **Text:** big words behind and in front of the body, loved: `references/depth-text.md`.
 - **Black theme, small thin text, no cutouts:** `references/black-look.md`. For quote and truth reels.
-- **Change the effects from reel to reel:** `references/new-effects.md`. The Edits app has more: `references/edits-app.md`. One-tap presets look cheap; copy techniques from big edits instead: `references/viral-gym-edits.md`.
+- **Change the effects from reel to reel:** `references/new-effects.md`. The Edits app has more: `references/edits-app.md`. One-tap presets look cheap; copy techniques from big edits instead: `references/viral-gym-edits.md`. Fast cuts on one lift shot (zoom punch, stutter, block glitch, negative hit, black gap, weight label): `references/fast-cuts.md`.
 - **Flash:** white body silhouettes, not plain white frames: `references/mask-flash.md`. Fast songs only. Soft songs get soft cuts and words tied to the song's mood: end of `references/depth-text.md`.
 - **Blink, whip, zoom blur, trails, and following a song's drop:** `references/moves.md`.
 - **Short styles for India:** `references/india-short-styles.md`.
@@ -94,5 +97,6 @@ Follow `modules/audio-discovery.md`. Search the current month first. Give three 
 - `adb` drops when the phone locks or is unplugged: wait a few seconds, then ask.
 
 ## Limits
+- Full list of what can't be done, and what won't: end of `references/style-library.md`. Say a limit plainly before promising a style.
 - HDR clips are refused: this FFmpeg build cannot convert them properly.
 - `$G selftest` runs the whole pipeline on generated footage. Run it after changing the studio, the plugin or FFmpeg.

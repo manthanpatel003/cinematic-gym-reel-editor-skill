@@ -19,7 +19,7 @@ Set per shot as `enter`, meaning how the shot arrives. They run last, on top of 
 - Keep the back or the pose for the answer. In a soft reel the answer comes by about 3.5 s.
 
 ## Learned while building
-- Keep at most two white flashes in any one second. More fails the flashing check; use `whip` or a hard cut for the other drum hits.
+- Keep at most two white flashes in any one second: each makes about three brightness jumps, and the check fails above 6 in a second (`mask-flash.md`). For more hits, use `whip` or a hard cut for the other drum hits.
 - Songs from Edits can sit up to 0.05 s off the cuts. Measure the hit at the reveal, then move `music.start` and every beat together: hit late, start later; hit early, start earlier.
 - Soft text: keep words on the shirt or a dark wall. Split a long line in two rather than let it run over a bright wall or a machine.
 - View the words at full size. Tails of p, y and commas were once cut off, and small sheets hid it.
